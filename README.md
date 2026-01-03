@@ -5,7 +5,7 @@
 ## Stats And Languages
 <p align="center">
 <a href="https://github.com/Sa-Sajjad">
-<img width="100%" height="100%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Sa-Sajjad&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&show=prs_merged,prs_merged_percentage"/>
+<img width="100%" height="100%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Sa-Sajjad&show_icons=true&theme=merko&hide_border=true&include_all_commits=true&count_private=true&show=prs_merged,prs_merged_percentage"/>
 <img width="100%" height="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=Sa-Sajjad&theme=radical&hide_border=true"/>
 </a>
 </p>
